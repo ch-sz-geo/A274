@@ -1,4 +1,4 @@
-:title: <Themenname> (<Themennummer>)
+:title: Alarmierung mobil (A274)
 :subtitle: Modelldokumentation
 ifdef::backend-pdf[]
 = {title}
