@@ -1,6 +1,8 @@
-== [todo] Modellbeschreibung
+== Modellbeschreibung
 
-<Beschreibung einfügen>
+Das Datenmodell beschreibt die Datenstruktur für die Alarmierung anhand mobiler Sirenen.
+
+Es umfasst die Routen sowie wichtige Knoten auf diesen Routen.
 
 ifdef::backend-pdf[]
 <<<
