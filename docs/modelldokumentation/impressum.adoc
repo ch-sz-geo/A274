@@ -1,15 +1,15 @@
 [discrete]
-=== [todo] Impressum
+=== Impressum
 
 *Erstellung*
 [cols="1, 3"]
 |===
-| Erstelldatum | 2024-01-01
+| Erstelldatum | 2026-12-01
 | letzte Änderung | {docdate}
-| Themen-Nummer | Annn
+| Themen-Nummer | A274
 | ID nach kGeoiV | --- 
-| Beteiligte | Vorname Nachname, Fachexperte (<Kürzel>), Amt 1 + 
-Vorname Nachname, Modellierer (<Kürzel>), Amt für Geoinformation
+| Beteiligte | Josef Hauser, Fachexperte (jha), Amt für Militär, Feuer- und Zivilschutz + 
+Silvana Deplazes, Modellierer (sde), Amt für Geoinformation
 |===
 
 *referenzierte Dokumente*
