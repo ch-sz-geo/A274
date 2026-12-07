@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ili:transfer
+  xmlns="http://www.interlis.ch/xtf/2.4/SZ_Alarmierung_mobil_V1"
+  xmlns:ili="http://www.interlis.ch/xtf/2.4/INTERLIS"
+  xmlns:geom="http://www.interlis.ch/geometry/1.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:Units="http://www.interlis.ch/xtf/2.4/Units">
+  <ili:headersection>
+    <ili:models>
+      <ili:model>SZ_Alarmierung_mobil_V1</ili:model>
+    </ili:models>
+    <ili:sender>AGI SZ</ili:sender>
+  </ili:headersection>
+  <ili:datasection>
+    <Stammdaten ili:bid="ch.sz.a274.stammdaten.2000-01-01">
+      <Routenart ili:tid="a4c2b233-b905-4895-8bca-115a6a6485a7"><Name>Alarmierungsroute</Name><Code>Alarmierungsroute</Code><SortierNr>0</SortierNr><Bemerkung></Bemerkung></Routenart>
+      <Routenart ili:tid="d0fcc5fc-1056-4111-9593-d31ee582c3bb"><Name>Verbindungsroute</Name><Code>Verbindungsroute</Code><SortierNr>1</SortierNr><Bemerkung></Bemerkung></Routenart>
+      <Routenart ili:tid="de533c64-a8cc-44ef-b778-545f1dff3699"><Name>Zu-/Rückfahrt</Name><Code>Zu_Rueckfahrt</Code><SortierNr>2</SortierNr><Bemerkung></Bemerkung></Routenart>
+      <Routenpunktart ili:tid="9cfa9597-db99-424d-8d48-0b2189b9ceb2"><Name>Startort</Name><Code>Startort</Code><SortierNr>0</SortierNr><Bemerkung></Bemerkung></Routenpunktart>
+      <Routenpunktart ili:tid="da0f3dda-8a53-47d9-86d7-47101805d9fd"><Name>Zielort</Name><Code>Zielort</Code><SortierNr>1</SortierNr><Bemerkung></Bemerkung></Routenpunktart>
+      <Routenpunktart ili:tid="a9f406cf-fee9-452f-b26b-ed664e9eb6d1"><Name>Wendepunkt</Name><Code>Wendepunkt</Code><SortierNr>2</SortierNr><Bemerkung></Bemerkung></Routenpunktart>
+    </Stammdaten>
+  </ili:datasection>
+</ili:transfer>
